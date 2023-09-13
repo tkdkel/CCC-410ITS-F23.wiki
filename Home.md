@@ -9,7 +9,7 @@ Welcome to the Wiki for the first semester of my Capstone project, which is done
 * **[[PXE Server]]**
 * **[[Malware Defense]]**
 
-### Mindmap
-Click here for the breakdown of the mindmap below.
+## Mindmap
+For an outline of the mindmap below, visit the [[Mindmap]] page.
 
 ![image](https://github.com/tkdkel/CCC-410ITS-03/assets/71239751/1abad89b-bc15-4592-8839-c26ecdfe3276)
