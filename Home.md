@@ -11,6 +11,3 @@ Welcome to the Wiki for the first semester of my Capstone project, which is done
 
 ### Mindmap
 Click here for the breakdown of the mindmap below.
-
-
-
