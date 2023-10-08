@@ -2,12 +2,12 @@
 Our design project was centered around trying to get everything planned and the feasibility of setting up a PXE server in the Esports Facility at Lakeside. We used this time to set up meetings with associated parties, look into management software, create proposals, and research how to set up the PXE server. There were a few things that couldn't get done due to conflicting schedules, but those should be finished within a week of posting this.
 
 # Objectives
-- [ ] Meet with Christian Konczal to discuss what he wants for the facility and the budget
+- [x] Meet with Christian Konczal to discuss what he wants for the facility and the budget
 - [ ] Create a one-page proposal for the project to give to Central ITS
 - [ ] Meet with Chris North of Central ITS to see if we're allowed to install a PXE server at Lakeside and the protocols that need to be followed
   - [ ] Assess network topology
-- [ ] Gather information on the PCs (OS, required applications, etc.)
-- [ ] Research types of physical servers that could be used and programs that could be used to manage the PCs
+- [x] Gather information on the PCs (OS, required applications, etc.)
+- [x] Research types of physical servers that could be used and programs that could be used to manage the PCs
 
 # References and Project Board
 * [Project Board](https://github.com/users/tkdkel/projects/2)
