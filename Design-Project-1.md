@@ -3,7 +3,6 @@ Our design project was centered around trying to get everything planned and the 
 
 # Objectives
 - [x] Meet with Christian Konczal to discuss what he wants for the facility and the budget
-- [ ] Create a one-page proposal for the project to give to Central ITS
 - [ ] Meet with Chris North of Central ITS to see if we're allowed to install a PXE server at Lakeside and the protocols that need to be followed
   - [ ] Assess network topology
 - [x] Gather information on the PCs (OS, required applications, etc.)
