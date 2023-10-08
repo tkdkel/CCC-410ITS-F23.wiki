@@ -1,8 +1,14 @@
 ## Added References as of 10/8/23
 | Num. | Citation |
 | ------------- | ------------- | 
-| 1 | link |
-| | desc |
+| 11 | “iCafeCloud - Billing Solution for eSports and Game Center.” iCafeCloud, https://www.icafecloud.com/. Accessed 8 Oct. 2023. |
+| | Information on one of the possible software. |
+| 12 | “Cyber Cafe and Venue Management Software SENET by ENESTECH.” SENET, https://senet.cloud/en/. Accessed 8 Oct. 2023. |
+| | Another possible software. |
+| 13 | ggCircuit. https://www.ggcircuit.com/ggleap. Accessed 8 Oct. 2023. |
+| | Another possible software. |
+| 14 | “ggLeap Alternatives, Competitors & Similar Software.” GetApp, https://www.getapp.com/operations-management-software/a/ggleap/alternatives/. Accessed 8 Oct. 2023. |
+| | The site I used to compare different esports management tools |
 
 ## Original References
 | Num. | Citation  |
