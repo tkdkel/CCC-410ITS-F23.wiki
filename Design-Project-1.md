@@ -22,4 +22,47 @@ We met with Christian Konczal to discuss what he wants for the Esports Facility.
 During the meeting, we also looked into programs for managing the server and PCs. Christian worked at a school that used a PXE server for their esports facility, so he was able to give input on what we should be looking for. One of the programs that would be good for us is GGLeap, but it's too expensive. Metactix would be a good contender for this, but we have to contact the company to look at pricing. We're planning on doing that once we get the project approved by Chris North and have actually purchased the physical server. 
 
 ### Meeting with Chris North
-This objective isn't finished, but we are working on it. 
+This objective isn't finished, but we are working on it. We're currently waiting on a response to see when Chris can meet with us since he has Tuesdays free but Mark and I are only free for 2 hours. We're hoping that this meeting will allow us to figure out the network topology, get access to the room with the servers, and get our project approved. The network topology objective is dependent on this meeting.
+
+### Computer Information
+The meeting with Christian allowed us to get some information on what he wants for the server, which includes some of the information on the computers. They would run Windows 10 and would have a list of games and applications installed by default. We have a document with all of these programs listed on it. We are also aware of power issues that have been going on at the facility due to construction. It's possible something was damaged but nobody was told about it since there have now been two power surges in the last week. This may interfere with our project, but work is being done to fix it. There are also 2 computers that are broken and will likely need to be replaced. Including the broken ones, there are 21 PCs in total.
+
+### Research
+We looked into both PXE servers and applications to manage the PCs following the meeting with Christian. Below are a few of the products we came across and their pros and cons. 
+
+---
+
+**Applications**
+
+<ins>ggLeap</ins>  
+* Pros
+  * Automatic game updates
+  * Integration with all required games
+  * Can be used to reserve seats at the facility
+* Cons
+  * Was told it was expensive, but can't find any pricing information
+  * Not much in terms of reviews or information online
+
+<ins>SENET</ins>
+* Pros
+  * Integration with all required games
+  * Can be used to reserve seats
+  * Resets everything after each reboot
+  * Updates all games at once
+  * One of the top-rated
+* Cons
+  * Starts at $1200/year
+  * No event logs
+
+<ins>iCafeCloud</ins>
+* Pros
+  * Control over PCs
+  * Automated game installations and updates
+  * Account management
+  * Stat tracking and leaderboards
+  * Create events
+  * Enable and disable games
+* Cons
+  * Smaller company, so may not be as reliable
+  * Have to pay more for it to be diskless (CCboot)
+  * $1210/year for diskless, $504/year for nondiskless
