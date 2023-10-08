@@ -16,10 +16,10 @@ Our design project was centered around trying to get everything planned and the 
 # Completed Tasks
 > The following is detailed documentation for the objectives we finished during this first Design Project. 
 
-## Meeting with Christian
+### Meeting with Christian
 We met with Christian Konczal to discuss what he wants for the Esports Facility. The basic idea is that all of the computers could be booted off of one image, allowing for easy updates and patches as well as management. He also wants it set up so that any customized settings (like mouse acceleration, pointer speed, display, etc.) can be undone whenever the PCs reboot. This would prevent people from having to reset everything to default settings right before a match, which is crucial for timeliness and playability. It would also be set to uninstall any non-whitelisted programs on reboot, which can help facility managers since they wouldn't have to go uninstall games at the end of their shift. 
 
 During the meeting, we also looked into programs for managing the server and PCs. Christian worked at a school that used a PXE server for their esports facility, so he was able to give input on what we should be looking for. One of the programs that would be good for us is GGLeap, but it's too expensive. Metactix would be a good contender for this, but we have to contact the company to look at pricing. We're planning on doing that once we get the project approved by Chris North and have actually purchased the physical server. 
 
-## Meeting with Chris North
+### Meeting with Chris North
 This objective isn't finished, but we are working on it. 
