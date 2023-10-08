@@ -1,3 +1,10 @@
+## Added References as of 10/8/23
+| Num. | Citation |
+| ------------- | ------------- | 
+| 1 | link |
+| | desc |
+
+## Original References
 | Num. | Citation  |
 | ------------- | ------------- | 
 | 1 | Childers, Bill. “PXE: Not Just for Server Networks Anymore!” Linux Journal, no. 180, 2009, [https://dl-acm-org.cobalt.champlain.edu/doi/fullHtml/10.5555/1524272.1524273](https://dl-acm-org.cobalt.champlain.edu/doi/fullHtml/10.5555/1524272.1524273). |
