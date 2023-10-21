@@ -3,6 +3,7 @@
 
 Welcome to the Wiki for the first semester of my Capstone project, which is done in collaboration with Mark Headley. All of our documentation for the Fall of 2023 can be found below.
 
+* [[Design Project 2]]  
 * [[Design Project 1]]
 * [[Mindmap]]
 * [[References]]
