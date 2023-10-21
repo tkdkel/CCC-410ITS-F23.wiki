@@ -1,4 +1,4 @@
-# Deliverable Statement
+# Design Project 2 - PXE Server
+# Project Information
 # Objectives
-# References and Project Board
 # Completed Tasks
