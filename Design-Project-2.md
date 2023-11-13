@@ -4,6 +4,7 @@ This design project revolves around the purchase of a server and a management pr
 # Project Information
 * [Design Project 2 Milestone](https://github.com/tkdkel/CCC-410ITS-03/milestone/2)
 * [Kanban Board](https://github.com/users/tkdkel/projects/2/views/1)
+* [Updated list of references](https://github.com/tkdkel/CCC-410ITS-03/wiki/References#added-references-as-of-111223)
 
 # Objectives
 ### Week 1
