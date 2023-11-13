@@ -24,8 +24,8 @@ This design project revolves around the purchase of a server and a management pr
 - [x] Research more programs compatible with Windows 10
 - [x] Lower down selections to top 3 choices
   - [ ] Contact companies to get information on server requirements
-- [ ] Run top 3 by Christian
-- [ ] Decide on program
+- [x] Run top 3 by Christian
+- [x] Decide on program
 
 **<ins>Start looking at servers</ins>**
 - [x] Get budget for server
@@ -53,3 +53,6 @@ We had a virtual meeting with both Chris North of Central IT and Christian Koncz
 
 ### Meeting with Joe Eastman
 We met with Joe Eastman after the meeting with Christian and Chris and updated him on our progress. This included a semi-final plan of action for the next few weeks and what program we'd likely be going with. He brought up some possible issues we could run into and things we should consider. We got the "okay" to go forward with our project, so we planned a meeting with one of the employees at Metactix. 
+
+### Program Decision
+We chose to look into a third-party LAN management software because we figured it would be easier to troubleshoot, have more resources at our disposal, and we wouldn't have to focus on coding our own solution. After looking at several different options that are commercially available, we chose Metactix due to its budget and reliability, as well as a minor connection with the brand. We set up a meeting with one of the employees at Metactix, but their internet crashed right before our meeting was scheduled. We currently have it rescheduled for November 15. This meeting will help us decide what type of server we should buy based on the requirements of Metactix. 
