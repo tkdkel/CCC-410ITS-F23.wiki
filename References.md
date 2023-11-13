@@ -1,3 +1,12 @@
+## Added References as of 11/12/23
+| Num. | Citation |
+| ------------- | ------------- | 
+| 15 | Metactix Game Center Management Software. Metactix, https://metactix.gg/. |
+| | Metactix's main website, which is the program we are going to be moving forward with. |
+| 16 | Metactix Scholastic Game Center Management Software. Metactix, https://metactix.gg/solutions-for-schools.html. |
+| | Basic rundown of the versatility of Metactix for a school esports environment. |
+
+
 ## Added References as of 10/8/23
 | Num. | Citation |
 | ------------- | ------------- | 
