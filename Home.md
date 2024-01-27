@@ -1,6 +1,3 @@
-# Spring '24
-> CCC-412ITS-03
-
 # Fall '23
 > CCC-410ITS-03
 
